@@ -1,6 +1,6 @@
 # Krivopusk Dmitriy
 
-Hi there, I'm Dmtriy, a Python backend developer with a passion for building scalable and efficient applications.
+Hi there, I'm Dmtriy, a Python backend/AI developer with a passion for building scalable and efficient applications.
 
 These days I'm focused on:
 
